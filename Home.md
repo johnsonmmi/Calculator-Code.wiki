@@ -1,7 +1,7 @@
 # **Welcome to the Calculator-Code wiki!**
 
 
-##  Title:
+### Title:
 Lunch Timer
 
 ### Description:
