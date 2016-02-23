@@ -2,7 +2,7 @@
 
 
 ### **Lunch Timer**
-### Description:
+**Description:**
 This program tells you how much time there is until lunch.
-### Author(s):
+**Author(s):**
 Ben Johnson and Jake Shufelt
